@@ -7,7 +7,7 @@
 ###
 
 - 🔭 I’m currently working on medical applications (DIGA) for Android with Jetpack Compose
-- 🌱 I’m currently learning Scala and functional programming
+- 🌱 I’m currently learning Scala, Clojure and more functional programming stuff
 - 😄 Pronouns: He/Him
 
 ###
@@ -21,7 +21,7 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width=48 />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scala/scala-original.svg" width=48/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width=48/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width=48/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/clojure/clojure-original.svg" width=48/>
 </div>
 <br>
 <div align="center">
